@@ -18,7 +18,7 @@ Yast::PackageCallbacks.InitPackageCallbacks
 Yast::Pkg.TargetInitialize("/")
 # Load the installed packages into the pool.
 Yast::Pkg.TargetLoad
-# Load the repository configuration.
+# Load the repository configuration. Refreshes the repositories if needed.
 Yast::Pkg.SourceRestore
 # Load the available packages in the repositories to the pool.
 Yast::Pkg.SourceLoad
