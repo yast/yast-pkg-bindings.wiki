@@ -3,6 +3,11 @@
 ## Initialization
 
 ```ruby
+# basic UI initialization, only needed in a plain Ruby file or in an irb session
+require "yast"
+Yast.ui_component="qt"
+Yast.import "UI"
+
 # import the pkg-bindings module
 Yast.import "Pkg"
 
